@@ -1,0 +1,62 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--space-4);
+}
+
+.skeleton {
+  height: 260px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: linear-gradient(
+    100deg,
+    var(--bg-soft) 30%,
+    var(--card) 50%,
+    var(--bg-soft) 70%
+  );
+  background-size: 220% 100%;
+  animation: shimmer 1.3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 130% 0;
+  }
+  to {
+    background-position: -30% 0;
+  }
+}
+
+.state {
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  padding: var(--space-8) var(--space-5);
+  text-align: center;
+}
+
+.stateTitle {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.stateText {
+  margin-top: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.retry {
+  margin-top: var(--space-4);
+  border: 0;
+  border-radius: 999px;
+  background: var(--teal);
+  color: #fff;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  padding: 0.55rem 1rem;
+}
+
+.retry:hover {
+  background: var(--teal-dark);
+}

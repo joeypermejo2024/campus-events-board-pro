@@ -1,0 +1,26 @@
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(203, 213, 225, 0.35);
+  border-radius: 999px;
+  background: transparent;
+  color: #e2e8f0;
+  flex-shrink: 0;
+}
+
+.toggle:hover {
+  border-color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.toggle svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
